@@ -1,0 +1,17 @@
+
+services:
+  # the chat_app container 
+  chat_app:
+    # build the current Dockerfile in this level 
+    build: .
+    # map the 7860 port to 7860 port on the docker container
+    ports:
+      - "${APP_PORT}:${APP_PORT}"
+    # the .env file is the enviroment file 
+    env_file:
+      - .env 
+    volumes:
+    # need to keep the JSON describing the executions perminant on the docker
+      - ./logs:/app/logs
+
+    

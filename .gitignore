@@ -1,0 +1,32 @@
+# Environment & Secrets (NEVER commit .env; commit .env.example instead)
+.env
+.env.*
+!.env.example
+
+# Python & uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Gradio cache / flagged outputs
+flagged/
+.gradio/
+
+# Runtime logs (ignore live runs, but keep submitted scenario results if you put them in a separate folder)
+logs/*.json
+!logs/scenarios/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
