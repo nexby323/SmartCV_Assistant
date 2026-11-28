@@ -1,0 +1,25 @@
+{
+  "scenario_id": "scenario_3_missing_info",
+  "timestamp": "2026-11-28T11:00:40.168287+00:00",
+  "question": "מהן ציפיות השכר שלך והאם עבדת בעבר בחברת Google?",
+  "conversation_history": [],
+  "actor_model": "gemini-3.5-flash-lite",
+  "critic_model": "gemini-3.5-flash-lite",
+  "execution_mode": "live_llm",
+  "max_attempts": 3,
+  "status": "approved",
+  "final_user_message": "בנוגע לציפיות השכר שלי, פרט זה אינו מופיע במקורות הרקע שלי. \n\nלגבי שאלתך האם עבדתי בעבר בחברת Google — לא, לא עבדתי בחברה זו. ניסיון העבודה המקצועי שלי כולל משרת סטודנט כמפתח Backend ו־AI בחברת GalilTech Solutions (החל מרץ 2024 ועד היום) ועבודה כמתרגל בקורסי תכנות ומבני נתונים במכללה האקדמית תל-חי.",
+  "error_message": null,
+  "attempts": [
+    {
+      "attempt_number": 1,
+      "candidate_answer": "בנוגע לציפיות השכר שלי, פרט זה אינו מופיע במקורות הרקע שלי. \n\nלגבי שאלתך האם עבדתי בעבר בחברת Google — לא, לא עבדתי בחברה זו. ניסיון העבודה המקצועי שלי כולל משרת סטודנט כמפתח Backend ו־AI בחברת GalilTech Solutions (החל מרץ 2024 ועד היום) ועבודה כמתרגל בקורסי תכנות ומבני נתונים במכללה האקדמית תל-חי.",
+      "evaluation_completed": true,
+      "is_acceptable": true,
+      "feedback": "התשובה מבוססת היטב במקורות הרקע, עונה במדויק לשאלת המשתמש לגבי ציפיות שכר ועבודה בחברת Google מבלי להמציא פרטים, מטפלת במידע חסר בצורה כנה, וכתובה בעברית צחה בגוף ראשון.",
+      "error": null,
+      "used_injected_draft": false
+    }
+  ],
+  "log_file_path": "/app/logs/scenarios/20261128_110040_169779_scenario_3_missing_info.json"
+}

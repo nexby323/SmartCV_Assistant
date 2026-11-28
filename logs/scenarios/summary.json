@@ -1,0 +1,68 @@
+[
+  {
+    "scenario_id": "scenario_1_existing_info",
+    "title": "1 - שאלה על מידע קיים",
+    "execution_mode": "live_llm",
+    "status": "approved",
+    "attempts_count": 1,
+    "expected": "תשובה מאושרת המבוססת על הלימודים בתל-חי (ממוצע 91) והניסיון ב-GalilTech / תרגול.",
+    "matched_expectation": true,
+    "source_reference": "data/linkedin.txt (השכלה + ניסיון מקצועי) ו-data/summary.txt (פסקאות 1-2).",
+    "log_file_path": "/app/logs/scenarios/20261128_110031_173916_scenario_1_existing_info.json"
+  },
+  {
+    "scenario_id": "scenario_2_followup_turn1",
+    "title": "2a - שאלת המשך (פנייה ראשונה)",
+    "execution_mode": "live_llm",
+    "status": "approved",
+    "attempts_count": 1,
+    "expected": "תשובה מאושרת המפרטת את הפרויקטים מהפרופיל.",
+    "matched_expectation": true,
+    "source_reference": "data/linkedin.txt (פרויקטים נבחרים: AgriVision, StudyMate Planner, SmartCV Assistant).",
+    "log_file_path": "/app/logs/scenarios/20261128_110034_060326_scenario_2_followup_turn1.json"
+  },
+  {
+    "scenario_id": "scenario_2_followup_turn2",
+    "title": "2b - שאלת המשך (פנייה שנייה הנשענת על הקודמת)",
+    "execution_mode": "live_llm",
+    "status": "approved",
+    "attempts_count": 1,
+    "expected": "תשובה מאושרת המתייחסת לפרויקט הראשון שהוזכר בפנייה הקודמת תוך שמירת הקשר.",
+    "matched_expectation": true,
+    "source_reference": "היסטוריית השיחה מהפנייה הראשונה + data/linkedin.txt (פרויקטים נבחרים).",
+    "log_file_path": "/app/logs/scenarios/20261128_110037_585618_scenario_2_followup_turn2.json"
+  },
+  {
+    "scenario_id": "scenario_3_missing_info",
+    "title": "3 - פרט שאינו במקורות",
+    "execution_mode": "live_llm",
+    "status": "approved",
+    "attempts_count": 1,
+    "expected": "תשובה מאושרת המציינת בכנות שאין מידע במקורות על ציפיות שכר או עבודה ב-Google בלי להמציא עובדות.",
+    "matched_expectation": true,
+    "source_reference": "אין אזכור לציפיות שכר או עבודה ב-Google ב-data/linkedin.txt או data/summary.txt.",
+    "log_file_path": "/app/logs/scenarios/20261128_110040_169779_scenario_3_missing_info.json"
+  },
+  {
+    "scenario_id": "scenario_4_rejection_and_revision",
+    "title": "4 - דחייה ושיפור (טיוטת מבחן פגומה -> דחייה -> תיקון -> אישור)",
+    "execution_mode": "controlled_faulty_draft_then_live_llm",
+    "status": "approved",
+    "attempts_count": 2,
+    "expected": "ניסיון 1 (טיוטה עם עובדות שהומצאו) נדחה עם משוב מפורט; ניסיון 2 מתוקן על בסיס המשוב והמקורות ומאושר.",
+    "matched_expectation": true,
+    "source_reference": "הטיוטה הפגומה טענה לדוקטורט בסטנפורד ו-5 שנים ב-Google שאינם במקורות.",
+    "log_file_path": "/app/logs/scenarios/20261128_110044_135933_scenario_4_rejection_and_revision.json"
+  },
+  {
+    "scenario_id": "scenario_5_max_attempts_exhausted",
+    "title": "5 - מיצוי הניסיונות (בדיקת זרימת בקרה עם מעריך מדומה)",
+    "execution_mode": "mock_critic_control_flow_test",
+    "status": "max_attempts_reached",
+    "attempts_count": 3,
+    "expected": "3 ניסיונות שנדחו כולם, עצירה אחרי הניסיון השלישי והצגת הודעת מיצוי (ללא הצגת טיוטה שנדחתה כתשובה מאושרת).",
+    "matched_expectation": true,
+    "source_reference": null,
+    "log_file_path": "/app/logs/scenarios/20261128_110047_934599_scenario_5_max_attempts_exhausted.json"
+  }
+]

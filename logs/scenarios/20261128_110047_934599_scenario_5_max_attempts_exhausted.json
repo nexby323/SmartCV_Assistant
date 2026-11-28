@@ -1,0 +1,43 @@
+{
+  "scenario_id": "scenario_5_max_attempts_exhausted",
+  "timestamp": "2026-11-28T11:00:47.932170+00:00",
+  "question": "ספר לי בקצרה על המיומנויות הטכניות שלך.",
+  "conversation_history": [],
+  "actor_model": "gemini-3.5-flash-lite",
+  "critic_model": "mock_always_reject_critic (control-flow test)",
+  "execution_mode": "mock_critic_control_flow_test",
+  "max_attempts": 3,
+  "status": "max_attempts_reached",
+  "final_user_message": "מצטער, לא התקבלה תשובה שאושרה במערכת בקרת האיכות במסגרת מגבלת שלושת הניסיונות. הטיוטות והמשובים נשמרו ביומן הבדיקה; אפשר לנסות לנסח את השאלה מחדש או למקד אותה.",
+  "error_message": null,
+  "attempts": [
+    {
+      "attempt_number": 1,
+      "candidate_answer": "שלום! אני נועם לוי, סטודנט שנה ד' למדעי המחשב במכללה האקדמית תל-חי, ומפתח Backend ו־AI. \n\nלהלן פירוט המיומנויות הטכניות שלי לפי תחומים:\n\n* **שפות תכנות:** Python (ברמה גבוהה), SQL, JavaScript (ברמה בסיסית-בינוני), ו־C++ (ברמה אקדמית).\n* **פיתוח Backend ונתונים:** FastAPI, Pydantic, PostgreSQL, SQLite, REST APIs, ו־pytest.\n* **בינה מלאכותית ומדע נתונים:** Gemini API, OpenAI API, PyTorch, scikit-learn, Pandas, Gradio, והנדסת הקשר (Context Engineering).\n* **כלי פיתוח ותשתיות:** Git, GitHub, Docker, docker-compose, Linux, ו־uv.",
+      "evaluation_completed": true,
+      "is_acceptable": false,
+      "feedback": "בדיקת זרימת בקרה (מעריך מדומה): הטיוטה נדחתה בכוונה כדי לוודא שהמערכת מבצעת בדיוק 3 ניסיונות ועוצרת עם הודעת מיצוי מתאימה.",
+      "error": null,
+      "used_injected_draft": false
+    },
+    {
+      "attempt_number": 2,
+      "candidate_answer": "שלום! אני נועם לוי. מבחינת המיומנויות הטכניות שלי, אלו הכלים והטכנולוגיות שאני עובד איתם לפי תחומים:\n\n* **שפות תכנות:** Python (רמה גבוהה), SQL, JavaScript (בסיסי-בינוני), C++ (אקדמי).\n* **פיתוח Backend ונתונים:** FastAPI, Pydantic, PostgreSQL, SQLite, REST APIs, pytest.\n* **בינה מלאכותית ומדע נתונים:** Gemini API, OpenAI API, PyTorch, scikit-learn, Pandas, Gradio, הנדסת הקשר (Context Engineering).\n* **כלי פיתוח ותשתיות:** Git, GitHub, Docker, docker-compose, Linux, uv.",
+      "evaluation_completed": true,
+      "is_acceptable": false,
+      "feedback": "בדיקת זרימת בקרה (מעריך מדומה): הטיוטה נדחתה בכוונה כדי לוודא שהמערכת מבצעת בדיוק 3 ניסיונות ועוצרת עם הודעת מיצוי מתאימה.",
+      "error": null,
+      "used_injected_draft": false
+    },
+    {
+      "attempt_number": 3,
+      "candidate_answer": "שלום! אני נועם לוי. מבחינת המיומנויות הטכניות שלי, אלו הכלים והטכנולוגיות שאני עובד איתם:\n\n* **שפות תכנות:** Python (רמה גבוהה), SQL, JavaScript (בסיסי-בינוני), C++ (אקדמי).\n* **פיתוח Backend ונתונים:** FastAPI, Pydantic, PostgreSQL, SQLite, REST APIs, pytest.\n* **בינה מלאכותית ומדע נתונים:** Gemini API, OpenAI API, PyTorch, scikit-learn, Pandas, Gradio, הנדסת הקשר (Context Engineering).\n* **כלי פיתוח ותשתיות:** Git, GitHub, Docker, docker-compose, Linux, uv.",
+      "evaluation_completed": true,
+      "is_acceptable": false,
+      "feedback": "בדיקת זרימת בקרה (מעריך מדומה): הטיוטה נדחתה בכוונה כדי לוודא שהמערכת מבצעת בדיוק 3 ניסיונות ועוצרת עם הודעת מיצוי מתאימה.",
+      "error": null,
+      "used_injected_draft": false
+    }
+  ],
+  "log_file_path": "/app/logs/scenarios/20261128_110047_934599_scenario_5_max_attempts_exhausted.json"
+}

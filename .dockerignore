@@ -1,0 +1,26 @@
+# Exclude local virtual environments so Windows/host .venv never overwrites Linux /app/.venv
+.venv/
+venv/
+
+# Never bake secrets into the Docker image (passed at runtime via docker-compose env_file)
+.env
+.env.*
+!.env.example
+
+# Exclude Git metadata, caches, and runtime logs (logs are mounted as a volume)
+.git/
+.gitignore
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.gradio/
+flagged/
+logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

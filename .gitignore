@@ -22,6 +22,7 @@ flagged/
 
 # Runtime logs (ignore live runs, but keep submitted scenario results if you put them in a separate folder)
 logs/*.json
+logs/offline_check/
 !logs/scenarios/
 
 # OS & Editors

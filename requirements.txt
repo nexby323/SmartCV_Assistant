@@ -1,0 +1,5 @@
+google-genai>=1.0.0
+gradio>=6.32.0
+pydantic>=2.14.4
+pypdf>=7.2.0
+python-dotenv>=1.2.4

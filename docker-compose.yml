@@ -1,17 +1,19 @@
-
 services:
-  # the chat_app container 
+  # Main container running the Hebrew Gradio CV Chat (also used to run scenario tests)
   chat_app:
-    # build the current Dockerfile in this level 
+    # Build the image from the Dockerfile in the project root
     build: .
-    # map the 7860 port to 7860 port on the docker container
+    # Map host port to container port (defaults to 7860 if APP_PORT is blank/unset)
     ports:
-      - "${APP_PORT}:${APP_PORT}"
-    # the .env file is the enviroment file 
+      - "${APP_PORT:-7860}:${APP_PORT:-7860}"
+    # Inject GEMINI_API_KEY and optional model/port overrides from .env at runtime
     env_file:
-      - .env 
+      - .env
+    environment:
+      - GRADIO_SERVER_NAME=0.0.0.0
+      - GRADIO_SERVER_PORT=${APP_PORT:-7860}
     volumes:
-    # need to keep the JSON describing the executions perminant on the docker
+      # Persist JSON execution logs on the host machine
       - ./logs:/app/logs
-
-    
+      # Mount profile text files read-only so edits take effect without rebuilding
+      - ./data:/app/data:ro
