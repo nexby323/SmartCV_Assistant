@@ -88,7 +88,7 @@ CV_Creator/
 
 ## Models & Runtime Configuration
 
-> **Model Update Note:** `gemini-2.5-flash` (referenced in older slides) has been deprecated and is no longer supported by the Gemini API. This project uses **`gemini-3.8-flash`** (shown in Lecture 2, Slide 4) as the active default model for both the Actor and Critic.
+>**model used:**  This project uses **`gemini-3.8-flash`**  as the active default model for both the Actor and Critic.
 
 | Component | Default Model | Temperature | Role Details |
 | :--- | :--- | :---: | :--- |
@@ -130,8 +130,6 @@ ACTOR_MODEL=gemini-3.8-flash
 CRITIC_MODEL=gemini-3.8-flash
 APP_PORT=7860
 ```
-
-> **Security Reminder:** `.env` is excluded by both `.gitignore` and `.dockerignore`. Never commit real API keys, bake them into a Docker image, or expose them in screenshots.
 
 ### (Optional) Customize the Example Profile
 
